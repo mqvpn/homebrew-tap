@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formulae for [mp0rta](https://github.com/mp0rta) projects.
+Homebrew formulae for [mqvpn](https://github.com/mqvpn) projects.
 
 ## Formulae
 
@@ -11,7 +11,7 @@ Homebrew formulae for [mp0rta](https://github.com/mp0rta) projects.
 ## Install
 
 ```sh
-brew install mp0rta/tap/mqvpn
+brew install mqvpn/tap/mqvpn
 ```
 
 `mqvpn` requires macOS on Apple silicon. The formula installs the official
