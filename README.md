@@ -6,7 +6,7 @@ Homebrew formulae for [mqvpn](https://github.com/mqvpn) projects.
 
 | Formula | Description |
 |---|---|
-| [`mqvpn`](https://github.com/mp0rta/mqvpn) | Multipath VPN using MASQUE CONNECT-IP (RFC 9484) and Multipath QUIC |
+| [`mqvpn`](https://github.com/mqvpn/mqvpn) | Multipath VPN using MASQUE CONNECT-IP (RFC 9484) and Multipath QUIC |
 
 ## Install
 
