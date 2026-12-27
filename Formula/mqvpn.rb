@@ -10,7 +10,7 @@ class Mqvpn < Formula
   depends_on arch: :arm64
 
   livecheck do
-    url :url
+    url :stable
     strategy :github_latest
   end
 
